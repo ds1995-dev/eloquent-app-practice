@@ -17,7 +17,7 @@ Eloquentモデルを使ったブログシステムの投稿一覧機能を作成
 - Soft Delete機能の実装
 
 ## 動作確認
-1. git clone
+1. git clone https://github.com/ds1995-dev/eloquent-app-practice.git
 2. cd eloquent-app-practice
 3. composer install
 4. cp .env.example .env
